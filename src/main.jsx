@@ -314,17 +314,22 @@ function App() {
                     <div className="project-number">{project.number}</div>
                     <div className="project-icon"><Icon size={36} /></div>
                     <div className="browser-frame">
-                      <div className="browser-bar"><span /><span /><span /></div>
-                      <div className="browser-content">
-                        <div className="browser-sidebar" />
-                        <div className="browser-main">
-                          <div className="ui-line wide" />
-                          <div className="ui-line" />
-                          <div className="ui-grid"><span /><span /><span /></div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+                     <div className="browser-bar">
+                      <span />
+                      <span />
+                      <span />
+                     </div>
+
+                     {project.image && (
+                      <img
+                        src={project.image}
+                        alt={`${project.title} project screenshot`}
+                        className="project-image"
+                        loading="lazy"
+                      />
+                    )}
+                   </div>
+               </div>
                   <div className="project-content">
                     <span className="project-subtitle">{project.subtitle}</span>
                     <h3>{project.title}</h3>
