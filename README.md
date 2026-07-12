@@ -1,4 +1,4 @@
-# Anushka Portfolio
+# Navoda Portfolio
 
 A modern, responsive developer portfolio built with React and Vite.
 
