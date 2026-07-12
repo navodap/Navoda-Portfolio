@@ -56,6 +56,7 @@ const projects = [
     highlights: ['Tourist booking journey', 'Partner dashboard', 'Trip planner', 'Admin approvals'],
     github: 'https://github.com/hsg-official/GoTravel',
     demo: '#',
+    image: "/images/tourismhub.jpeg",
   },
   {
     number: '02',
